@@ -4,8 +4,8 @@ import Button from 'react-bootstrap/Button'
 import SIgn_img from '../Assets/Images/Sign.svg'
 import { NavLink } from 'react-router-dom'
 import { useNavigate } from 'react-router-dom'
-import { ToastContainer, toast } from 'react-toastify';
-  import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer, toast } from 'react-toastify'
+  import 'react-toastify/dist/ReactToastify.css'
 
 const Home = () => {
 
